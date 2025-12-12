@@ -1,0 +1,86 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container
+{
+    width: 80%;
+}
+
+.card-padding-x
+{
+    padding-right: 40px;
+    padding-left: 40px;
+}
+
+.height-50
+{
+    height: 50px;
+}
+
+.header
+{
+    position: fixed;
+    top: 0;
+    left: 5%;
+}
+
+.mt-70
+{
+    margin-top: 70px;
+}
+
+.bg-white
+{
+    background-color: white;
+}
+
+.bg-yellow
+{
+    background-color: yellow;
+}
+
+.width-100
+{
+    width: 100%;
+}
+
+.width-80
+{
+    width: 100px;
+}
+
+.card-element
+{
+  border-radius: 8px;
+}
+
+.card-bg
+{
+  background-color: rgb(29, 29, 51);
+}
+
+.card-element p, .card-element h2
+{
+    color: white;
+}
+
+.card-element img
+{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.img-size
+{
+    max-width: 50%;
+    max-height: 300px;
+}
+
+.card-title
+{
+    margin-top: 20px;
+}
